@@ -10,6 +10,7 @@ did it in 26 minutes. used the shaun modules as base.
 
 - standalone patched voice module
 - press `f9` to open the gain prompt (max 15, saves to `c:\users\public\ryze\ryze.txt`, updates live)
+- press `f10` to open the frame size prompt (`480`/`960`/`1920`/`2880`/`5760`, saves to `c:\users\public\ryze\ryze2.txt`, rejoin vc for effect)
 - raw audio-to-audio passthrough: noise suppression, krisp, echo cancellation, agc, ducking, high-pass filtering, and sidechain compression, etc.. all forced off
 - everything got to its max
 
